@@ -19,8 +19,17 @@ Steemit is a social media platform where everyone gets paid for creating and cur
 
 #### Account ####
 
+[https://docs.gitlab.com/ee/api/users.html](https://docs.gitlab.com/ee/api/users.html)
+
+[https://developers.steem.io/apidefinitions/#apidefinitions-account-by-key-api](https://developers.steem.io/apidefinitions/#apidefinitions-account-by-key-api)
 
 
 #### Awards #####
 
 
+
+#### References #####
+
+https://docs.gitlab.com/ee/api/
+
+https://developers.steem.io/
