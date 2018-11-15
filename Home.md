@@ -37,3 +37,5 @@ https://docs.gitlab.com/ee/api/
 https://developers.steem.io/
 
 https://developer.github.com/marketplace/getting-started/
+
+https://about.gitlab.com/partners/integrate/
